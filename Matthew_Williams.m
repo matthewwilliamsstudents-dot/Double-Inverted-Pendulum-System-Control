@@ -1,8 +1,3 @@
-%%
-% Double Inverted Pendulum System Control 
-% MENG 5043 Control System Design 
-% Matthew Williams
-
 
 %%
 % Parameter values
